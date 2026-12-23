@@ -1,0 +1,20 @@
+<resources>
+    <string name="app_name">Gym Rise</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_workout">Workout</string>
+    <string name="nav_quests">Quests</string>
+    <string name="nav_progress">Progress</string>
+    <string name="nav_profile">Profile</string>
+    <string name="ai_firebase_notice">AI Coach requires Firebase to connect to live Gemini. Showing clearly labeled sample preview responses.</string>
+    <string name="ai_sample_tag">Sample Preview</string>
+    <string name="local_league_badge">Local Rival League</string>
+    <string name="action_awaken">Awaken Your Rise</string>
+    <string name="action_complete_workout">Complete Workout</string>
+    <string name="action_open_ai_coach">AI Fitness Coach</string>
+    <string name="label_dark_theme">Dark Mode</string>
+    <string name="label_notifications">Quest Reminders</string>
+    <string name="label_reset_progress">Reset Progress</string>
+    <string name="desc_player_avatar">Player avatar portrait</string>
+    <string name="desc_onboarding_hero">Futuristic arena gate hero artwork</string>
+    <string name="desc_workout_illustration">Workout category illustration</string>
+</resources>

@@ -1,0 +1,6 @@
+{
+  "name": "Gym Rise",
+  "description": "Transform real-life workouts into a futuristic fitness RPG with XP, levels, daily quests, body transformation tracking, leaderboards, and an AI fitness coach.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
